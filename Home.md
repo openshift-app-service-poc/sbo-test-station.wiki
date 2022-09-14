@@ -19,4 +19,4 @@ roleRef:
   For now, we deployed services and apps through the same helm chart
 * The application is exposing 3000 as the port. But the configuration expects 8080
 * We are not able to get the details of the binding (We tried to forward 3000, but that didn't work).
-
+* After deleting a Deployment, select "prune" option during sync (Otherwise object is not getting deleted)
